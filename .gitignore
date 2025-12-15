@@ -1,0 +1,79 @@
+# ======================
+# Data directories (never commit large data files)
+# ======================
+data/
+artifacts/
+
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ======================
+# Jupyter Notebooks
+# ======================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ======================
+# Virtual environments
+# ======================
+venv/
+ENV/
+env/
+.venv/
+
+# ======================
+# IDE / Editor
+# ======================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ======================
+# Reports (optional - uncomment to keep)
+# ======================
+# reports/
+
+# ======================
+# Logs
+# ======================
+*.log
+logs/
+
+# ======================
+# Model artifacts
+# ======================
+*.pkl
+*.joblib
+*.h5
+
+# ======================
+# Temporary files
+# ======================
+tmp/
+temp/
+*.tmp
+
